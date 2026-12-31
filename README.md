@@ -1,4 +1,4 @@
-# Malik Nakoa
+![Malik Nakoa, Cloud and IT Support Engineer](assets/header.png)
 
 Cloud and IT support engineer, living between Melbourne and Tripoli. I find out why something broke, fix it, and write it down so the next person doesn't have to start again.
 
