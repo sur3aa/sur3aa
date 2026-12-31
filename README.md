@@ -8,6 +8,8 @@ Cloud and IT support engineer, living between Melbourne and Tripoli. I find out 
 
 - **[aws-account-checks](https://github.com/sur3aa/aws-account-checks)**: a read-only Python tool that finds open security groups, public S3 settings, unused credentials and missing MFA.
 - **[sql-support-cases](https://github.com/sur3aa/sql-support-cases)**: five "the report is wrong" tickets, with the SQL that finds the cause of each one.
+- **[claude-orchestrator](https://github.com/sur3aa/claude-orchestrator)**: hooks and a VS Code dashboard that track Claude Code agents and hand work over between sessions.
+- **[markdown-brain](https://github.com/sur3aa/markdown-brain)**: a command-line tool that searches, checks and backs up a folder of Markdown notes.
 
 ## What I work with
 
