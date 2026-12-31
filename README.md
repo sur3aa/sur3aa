@@ -1,28 +1,54 @@
 ![Malik Nakoa, Cloud and IT Support Engineer](assets/header.png)
 
-Cloud and IT support engineer, living between Melbourne and Tripoli. I find out why something broke, fix it, and write it down so the next person doesn't have to start again.
+I find out why something broke, fix it, and write it down so the next person doesn't have to start again. I work across cloud, Level 2 application support and the service desk, in English and Arabic.
 
-**Open to work** in Australia, Libya, Saudi Arabia, the UAE and Qatar. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/malik-it).
+**Open to work** in Australia, Libya, Saudi Arabia, the UAE and Qatar. I can start immediately. Message me on [LinkedIn](https://www.linkedin.com/in/malik-it).
 
-## Projects
+## Selected work
 
-- **[aws-account-checks](https://github.com/sur3aa/aws-account-checks)**: a read-only Python tool that finds open security groups, public S3 settings, unused credentials and missing MFA.
-- **[sql-support-cases](https://github.com/sur3aa/sql-support-cases)**: five "the report is wrong" tickets, with the SQL that finds the cause of each one.
-- **[claude-orchestrator](https://github.com/sur3aa/claude-orchestrator)**: hooks and a VS Code dashboard that track Claude Code agents and hand work over between sessions.
-- **[markdown-brain](https://github.com/sur3aa/markdown-brain)**: a command-line tool that searches, checks and backs up a folder of Markdown notes.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sur3aa/windows-support-toolkit"><img src="assets/windows.png" alt="windows-support-toolkit: a network check that stops at the step that breaks"></a>
+<p><b><a href="https://github.com/sur3aa/windows-support-toolkit">Windows support toolkit</a></b><br>PowerShell checks for slow PCs and broken connections, with guides for the service desk.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sur3aa/aws-server-baseline"><img src="assets/baseline.png" alt="aws-server-baseline: a server with no inbound rules, reached through Session Manager"></a>
+<p><b><a href="https://github.com/sur3aa/aws-server-baseline">AWS server baseline</a></b><br>A monitored server with no open ports and no SSH keys, built and tested as code.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sur3aa/aws-account-checks"><img src="assets/checks.png" alt="aws-account-checks: a list of security problems found in an AWS account"></a>
+<p><b><a href="https://github.com/sur3aa/aws-account-checks">AWS account checks</a></b><br>A read-only Python tool that finds open security groups, public storage and missing MFA.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sur3aa/sql-support-cases"><img src="assets/sql.png" alt="sql-support-cases: a wrong report total traced to its causes"></a>
+<p><b><a href="https://github.com/sur3aa/sql-support-cases">SQL support cases</a></b><br>Five "the report is wrong" tickets, each traced to its cause with SQL.</p>
+</td>
+</tr>
+</table>
 
-## What I work with
+I also build developer tools: [claude-orchestrator](https://github.com/sur3aa/claude-orchestrator) tracks AI coding agents in VS Code, and [markdown-brain](https://github.com/sur3aa/markdown-brain) searches and backs up notes.
 
-| Area | Tools |
-| --- | --- |
-| Cloud | AWS, Azure, Terraform, Docker |
-| Support | SQL, REST APIs, log analysis, ServiceNow, Jira |
-| Systems | Linux, Windows, Active Directory, Entra ID, Microsoft 365 |
-| Scripting | Python, PowerShell, Bash |
+## Experience
 
-## Background
+| Role | Company | Dates |
+| --- | --- | --- |
+| Cloud Support Engineer | Nexora Cloud Solutions | Jan 2026 – Nov 2026 |
+| Application Support Analyst | Optima Software Group | Jul 2024 – Dec 2025 |
+| IT Support & Security Intern | Atlassian | Jun 2022 – Dec 2022 |
+| IT Service Desk | Metroline Technology Services | Jan 2022 – Jun 2022 |
+| IT Service Desk Intern | MetroTech IT Services | Jul 2021 – Dec 2021 |
 
-- Nearly 4 years of IT experience, including internships: cloud support, Level 2 application support and service desk
-- CompTIA Security+ and AWS Certified Cloud Practitioner
-- Bachelor of Information Technology, RMIT University
-- English and Arabic
+**Certifications:** CompTIA Security+, AWS Certified Cloud Practitioner. Working towards AWS Solutions Architect – Associate.<br>
+**Degree:** Bachelor of Information Technology, RMIT University.
+
+## Skills
+
+| Area | Tools | See it in |
+| --- | --- | --- |
+| Cloud | AWS, Azure, Terraform, Docker | [Server baseline](https://github.com/sur3aa/aws-server-baseline), [account checks](https://github.com/sur3aa/aws-account-checks) |
+| Systems | Windows, Linux, Active Directory, Entra ID, Microsoft 365 | [Windows toolkit](https://github.com/sur3aa/windows-support-toolkit) |
+| Application support | SQL, REST APIs, log analysis, ServiceNow, Jira | [SQL cases](https://github.com/sur3aa/sql-support-cases) |
+| Scripting | PowerShell, Python, Bash | [Windows toolkit](https://github.com/sur3aa/windows-support-toolkit), [account checks](https://github.com/sur3aa/aws-account-checks) |
