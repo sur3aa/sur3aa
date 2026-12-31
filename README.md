@@ -33,7 +33,7 @@ How I moved 12 Windows PCs to my own remote support server with no open ports: t
 
 ## Where I've worked
 
-| | | |
+| Role | Company | Dates |
 | --- | --- | --- |
 | **Cloud Support Engineer** | Nexora Cloud Solutions | Jan 2026 – Nov 2026 |
 | **Application Support Analyst** | Optima Software Group | Jul 2024 – Dec 2025 |
