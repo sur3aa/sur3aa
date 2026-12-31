@@ -11,7 +11,7 @@ Cloud and IT support engineer, living between Melbourne and Tripoli. I find out 
 
 ## What I work with
 
-| | |
+| Area | Tools |
 | --- | --- |
 | Cloud | AWS, Azure, Terraform, Docker |
 | Support | SQL, REST APIs, log analysis, ServiceNow, Jira |
