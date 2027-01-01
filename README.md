@@ -16,7 +16,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 **[Yoma English](https://yomaenglish.com)** is a live English school for Libya, for kids, teens and adults, in English and Arabic. Power cuts there are normal, so a lesson has to survive one. The code is private because it holds children's details, but [yoma-engineering](https://github.com/sur3aa/yoma-engineering) explains how it's built, with a small version you can run and try to break.
 
-**[remote-pc-fleet](https://github.com/sur3aa/remote-pc-fleet)** is how I moved 12 of my own Windows PCs to a remote support server with no open ports, including the four things that went wrong.
+**[remote-pc-fleet](https://github.com/sur3aa/remote-pc-fleet)** is how I moved 12 of my own Windows PCs to a remote support server with no open ports. Every update builds the whole setup on a throwaway Windows PC and uses it, which is how I found that 2FA was switched on in the file but not required.
 
 ## Reliability and cloud engineering
 
