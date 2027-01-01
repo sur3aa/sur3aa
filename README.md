@@ -30,11 +30,13 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 | | |
 | --- | --- |
+| [linux-tickets](https://github.com/sur3aa/linux-tickets) | Names ten common Linux faults. Every update breaks two real servers ten ways to check |
+| [m365-tickets](https://github.com/sur3aa/m365-tickets) | Why someone can't sign in to Microsoft 365, and what an attacker left behind |
 | [staff-changes](https://github.com/sur3aa/staff-changes) | Starters, movers and leavers in Active Directory: read the plan first, undo it after |
 | [sql-support-cases](https://github.com/sur3aa/sql-support-cases) | "The report is wrong" and "the report is slow", measured on half a million rows |
 | [windows-support-toolkit](https://github.com/sur3aa/windows-support-toolkit) | Finds the step where a connection breaks, and data hidden behind ordinary files |
 | [aws-account-checks](https://github.com/sur3aa/aws-account-checks) | Who isn't an admin today, but could make themselves one? |
-| [aws-server-baseline](https://github.com/sur3aa/aws-server-baseline) | A monitored server with no SSH and no open ports |
+| [aws-server-baseline](https://github.com/sur3aa/aws-server-baseline) | A monitored server with no SSH, and a plan that notices changes made by hand |
 | [markdown-brain](https://github.com/sur3aa/markdown-brain) | Search, checks and backups for a folder of notes |
 | [claude-orchestrator](https://github.com/sur3aa/claude-orchestrator) | Shows what AI coding agents are doing, inside VS Code |
 
