@@ -1,22 +1,24 @@
 ![Malik Nakoa, cloud and IT support engineer](assets/header.svg)
 
-I find out why something broke, fix it, and write it down so the next person doesn't start from zero. I've done that on service desks, in application support and in the cloud.
+Nearly four years in cloud support, Level 2 application support and service desk work, including internships. My work covers AWS and Azure operations, Terraform, identity and access, SQL investigation and support automation.
+
+The projects below are tested against real faults: stopped databases, locked tables, lost networks and failed logins. Each one says what was tested and what wasn't.
 
 **Open to work** in Australia, Libya, Saudi Arabia, the UAE and Qatar, starting immediately. [Message me on LinkedIn](https://www.linkedin.com/in/malik-it).
 
-## Try one of my tickets
+## Solve a live support ticket
 
 <a href="https://sur3aa.github.io"><img src="https://raw.githubusercontent.com/sur3aa/sur3aa.github.io/main/img/share.png" alt="Four PCs are down. Can you fix them?" width="100%"></a>
 
 Four support tickets you can solve in your browser. You pick what to check, read the output and name the cause. One of them really happened to me. **[Open the support desk](https://sur3aa.github.io)**
 
-## Things I run
+## In production
 
 **[Yoma English](https://yomaenglish.com)** is a live English school for Libya, for kids, teens and adults, in English and Arabic. Power cuts there are normal, so a lesson has to survive one. The code is private because it holds children's details, but [yoma-engineering](https://github.com/sur3aa/yoma-engineering) explains how it's built, with a small version you can run and try to break.
 
 **[remote-pc-fleet](https://github.com/sur3aa/remote-pc-fleet)** is how I moved 12 of my own Windows PCs to a remote support server with no open ports, including the four things that went wrong.
 
-## Things I break on purpose
+## Reliability and cloud engineering
 
 **[incident-drills](https://github.com/sur3aa/incident-drills)** is a small shop with six alerts. A script stops the database, locks a table or freezes a worker, then times how long the right alert takes to fire. Between 8 and 16 seconds, in the run I published.
 
@@ -24,7 +26,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 **[three-tier-aws](https://github.com/sur3aa/three-tier-aws)** is my university AWS project, rebuilt. The first version worked, and I can now name six things wrong with it.
 
-## Tools for everyday tickets
+## Support automation
 
 | | |
 | --- | --- |
@@ -36,7 +38,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 | [markdown-brain](https://github.com/sur3aa/markdown-brain) | Search, checks and backups for a folder of notes |
 | [claude-orchestrator](https://github.com/sur3aa/claude-orchestrator) | Shows what AI coding agents are doing, inside VS Code |
 
-## Where I've worked
+## Experience
 
 | Role | Company | Dates |
 | --- | --- | --- |
