@@ -2,7 +2,7 @@
 
 Nearly four years in cloud support, Level 2 application support and service desk work, including internships. My work covers AWS and Azure operations, Terraform, identity and access, SQL investigation and support automation.
 
-The projects below are tested against real faults: stopped databases, locked tables, lost networks and failed logins. Each one says what was tested and what wasn't.
+I test my projects by breaking them: stopped databases, locked tables, frozen workers, lost networks. Each one says what was tested and what wasn't.
 
 **Open to work** in Australia, Libya, Saudi Arabia, the UAE and Qatar, starting immediately. [Message me on LinkedIn](https://www.linkedin.com/in/malik-it).
 
