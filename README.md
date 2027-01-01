@@ -28,6 +28,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 | | |
 | --- | --- |
+| [staff-changes](https://github.com/sur3aa/staff-changes) | Starters, movers and leavers in Active Directory: read the plan first, undo it after |
 | [sql-support-cases](https://github.com/sur3aa/sql-support-cases) | "The report is wrong" and "the report is slow", measured on half a million rows |
 | [windows-support-toolkit](https://github.com/sur3aa/windows-support-toolkit) | Finds the step where a connection breaks, and data hidden behind ordinary files |
 | [aws-account-checks](https://github.com/sur3aa/aws-account-checks) | Who isn't an admin today, but could make themselves one? |
