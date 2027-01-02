@@ -22,7 +22,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 **[incident-drills](https://github.com/sur3aa/incident-drills)** is a small shop with six alerts. A script stops the database, locks a table or freezes a worker, then times how long the right alert takes to fire. One drill showed that payments could fail all night without a single alert. In the run I published, that one was noticed in 78 seconds and the others in 14 or less.
 
-**[kubernetes-zero-downtime](https://github.com/sur3aa/kubernetes-zero-downtime)** updates a shop on a real cluster while customers use it, and counts every request that fails. As set up: none of 2,830. With one setting taken out: 213. It also shows Kubernetes reporting a broken release as a success.
+**[kubernetes-zero-downtime](https://github.com/sur3aa/kubernetes-zero-downtime)** updates a shop on a real cluster while customers use it, and counts every request that fails. As set up: none of 2,844. With one setting taken out: 225. It also shows Kubernetes reporting a broken release as a success.
 
 **[nightshift](https://github.com/sur3aa/nightshift)** puts a room of PCs to work overnight. PCs get switched off, networks drop and replies go missing, so I wrote a simulator that puts the real queue code through thousands of bad nights. It found [three bugs](https://github.com/sur3aa/nightshift/blob/main/docs/simulation.md) that my normal tests had missed.
 
