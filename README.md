@@ -4,7 +4,7 @@ Nearly four years in cloud support, Level 2 application support and service desk
 
 I test my projects by breaking them: stopped databases, locked tables, frozen workers, lost networks. Each one says what was tested and what wasn't.
 
-**Open to work** in Australia, Libya, Saudi Arabia, the UAE and Qatar, starting immediately. [Message me on LinkedIn](https://www.linkedin.com/in/malik-it).
+**Open to work** remotely, or in Australia, Libya, Saudi Arabia, the UAE and Qatar, starting immediately. [Message me on LinkedIn](https://www.linkedin.com/in/malik-it).
 
 ## Solve a live support ticket
 
