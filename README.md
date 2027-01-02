@@ -32,7 +32,7 @@ Four support tickets you can solve in your browser. You pick what to check, read
 
 | | |
 | --- | --- |
-| [linux-tickets](https://github.com/sur3aa/linux-tickets) | Names ten common Linux faults. Every update breaks two real servers ten ways to check |
+| [linux-tickets](https://github.com/sur3aa/linux-tickets) | Names eleven common Linux faults. Every update breaks two real servers to check |
 | [m365-tickets](https://github.com/sur3aa/m365-tickets) | Why someone can't sign in to Microsoft 365, which Intune rule blocks their laptop, and what an attacker left behind |
 | [staff-changes](https://github.com/sur3aa/staff-changes) | Starters, movers and leavers in Active Directory: read the plan first, undo it after |
 | [sql-support-cases](https://github.com/sur3aa/sql-support-cases) | "The report is wrong" and "the report is slow", measured on half a million rows |
